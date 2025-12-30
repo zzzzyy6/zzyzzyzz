@@ -1,0 +1,24 @@
+{
+  "name": "xiamen-attractions",
+  "version": "1.0.0",
+  "description": "厦门旅游景点展示网站",
+  "main": "index.html",
+  "scripts": {
+    "dev": "echo '请在浏览器中打开 index.html 文件'",
+    "deploy": "echo '推送到 GitHub 后会自动部署到 GitHub Pages'"
+  },
+  "keywords": [
+    "厦门",
+    "旅游",
+    "景点",
+    "Vue3",
+    "Element Plus"
+  ],
+  "author": "曾智勇",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zzzzyy6/zzzzy123"
+  },
+  "homepage": "https://zzzzyy.github.io/zzzzy123"
+}
